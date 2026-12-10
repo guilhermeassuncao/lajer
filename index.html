@@ -6,6 +6,12 @@
   background:#fff;color:#0E2A3B!important;border:1.5px solid #0E2A3B;text-decoration:none;border-radius:999px;font-weight:700;font-size:14px;line-height:1.2}
 .linha .baixar{margin:0}
 .botoes{display:flex;gap:8px;flex:none}
+.precos{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px}
+@media(max-width:560px){.precos{font-size:12px}.precos th,.precos td{padding:8px 2px!important}.precos tbody th{white-space:normal}.precos thead th{font-size:10px!important;letter-spacing:0!important}}
+.precos th,.precos td{padding:10px 12px;border-bottom:1px solid #E2E7EB;text-align:right;white-space:nowrap}
+.precos thead th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#4A6272}
+.precos tbody th{text-align:left}
+.precos small{display:block;font-weight:400;color:#4A6272;font-size:13px}
 .baixar:hover{background:#0E2A3B;color:#fff!important}
 *{box-sizing:border-box}
 body{margin:0;background:#EEF1F3;color:#0E2A3B;font:17px/1.6 Lato,"Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -201,6 +207,24 @@ a.ini{text-decoration:none;color:inherit}
   <p><a class="baixar" href="faixas/faixa-de-cores-lajer-amarelo.png" download>⬇ PNG</a>
      <a class="baixar" href="faixas/faixa-de-cores-lajer-amarelo.svg" download>⬇ SVG</a></p>
   <p class="sub-parte">O PNG tem fundo transparente; o SVG estica sem perder qualidade.</p>
+</section>
+
+<section class="card" id="hospedagem">
+  <h2>Hospedagem do site da revista</h2>
+  <p>Para sair do periódicos Ufes, a revista roda no OJS (Open Journal Systems), o mesmo sistema usado lá, num servidor próprio. A opção é o VPS de 4 GB de memória da Hostinger, o suficiente para o OJS, com Docker, o que facilita instalar, atualizar e mudar de servidor no futuro.</p>
+  <div style="overflow-x:auto">
+  <table class="precos">
+    <thead><tr><th></th><th>12 meses</th><th>24 meses</th><th>36 meses</th><th>48 meses</th></tr></thead>
+    <tbody>
+      <tr><th>Hostinger <small>VPS 4 GB</small></th><td>R$ 720*</td><td>R$ 720</td><td>R$ 1.440</td><td>R$ 2.160</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="sub-parte">* O preço promocional é pago de uma vez pelos 24 meses (dá para parcelar em até 12x); depois, renova por R$ 59,99/mês. Preços consultados no site em 10/12/2026.</p>
+  <ul>
+    <li>Cobra em real e emite nota fiscal, o que facilita a prestação de contas.</li>
+    <li>Servidor no Brasil e suporte em português.</li>
+  </ul>
 </section>
 
 <section class="card fim">
