@@ -1,0 +1,167 @@
+/* Lajer — Latin American Journal of Energy Research
+   Design system: fontes, variáveis e componentes. https://lajer.com.br/design-system */
+
+@font-face { font-family: "C059"; src: url("fontes/c059-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "C059"; src: url("fontes/c059-italico.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "C059"; src: url("fontes/c059-negrito.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("fontes/lato-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("fontes/lato-italico.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("fontes/lato-negrito.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root {
+  /* Cores da marca */
+  --lajer-azul-marinho: #0E2A3B;
+  --lajer-cinza-azulado: #4A6272;
+  --lajer-verde: #17A673;
+  --lajer-verde-folha: #0B7A50;
+  --lajer-verde-escuro: #084A31;
+  --lajer-limao: #A3CC3A;
+  --lajer-sol: #F7C948;
+  --lajer-gas: #F28A1E;
+  --lajer-oleo: #8C4A1C;
+  --lajer-agua: #2F8FC4;
+  --lajer-creme: #F6EFE2;
+  --lajer-bege: #E6DCC8;
+
+  /* Neutros (do azul-marinho) */
+  --lajer-neutro-50: #F3F6F8;
+  --lajer-neutro-100: #E4EAEE;
+  --lajer-neutro-200: #CBD5DB;
+  --lajer-neutro-300: #A9B8C2;
+  --lajer-neutro-400: #7B8F9C;
+  --lajer-neutro-500: #4A6272;
+  --lajer-neutro-600: #35505F;
+  --lajer-neutro-700: #213E4F;
+  --lajer-neutro-800: #0E2A3B;
+
+  /* Verdes */
+  --lajer-verde-50: #E8F6EF;
+  --lajer-verde-100: #C9EBD9;
+  --lajer-verde-200: #8FDAB0;
+  --lajer-verde-300: #4FC18E;
+  --lajer-verde-400: #17A673;
+  --lajer-verde-500: #0F9062;
+  --lajer-verde-600: #0B7A50;
+  --lajer-verde-700: #096240;
+  --lajer-verde-800: #084A31;
+
+  /* Papéis: use estes no site */
+  --lajer-fundo: #FFFFFF;
+  --lajer-fundo-suave: #F3F6F8;
+  --lajer-fundo-creme: #F6EFE2;
+  --lajer-fundo-escuro: #0E2A3B;
+  --lajer-texto: #0E2A3B;
+  --lajer-texto-apoio: #4A6272;
+  --lajer-texto-invertido: #F3F6F8;
+  --lajer-borda: #DDE4E8;
+  --lajer-acao: #0B7A50;
+  --lajer-acao-hover: #084A31;
+  --lajer-foco: #2F8FC4;
+  --lajer-sucesso: #0B7A50;
+  --lajer-aviso: #8C4A1C;
+  --lajer-erro: #B3261E;
+  --lajer-info: #1B5F85;
+  --lajer-degrade: linear-gradient(90deg, #F7C948 4%, #A3CC3A 30%, #17A673 60%, #0B7A50 100%);
+
+  /* Tipografia */
+  --lajer-fonte-serif: "C059", "Century Schoolbook", "TeX Gyre Schola", Georgia, serif;
+  --lajer-fonte-sans: "Lato", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --lajer-fonte-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --lajer-texto-display: 3rem;
+  --lajer-texto-h1: 2.25rem;
+  --lajer-texto-h2: 1.75rem;
+  --lajer-texto-h3: 1.375rem;
+  --lajer-texto-h4: 1.125rem;
+  --lajer-texto-leitura: 1.125rem;
+  --lajer-texto-corpo: 1.0625rem;
+  --lajer-texto-pequeno: 0.875rem;
+  --lajer-texto-rotulo: 0.75rem;
+
+  /* Espaços, raios, sombras e larguras */
+  --lajer-espaco-1: 0.25rem;
+  --lajer-espaco-2: 0.5rem;
+  --lajer-espaco-3: 0.75rem;
+  --lajer-espaco-4: 1rem;
+  --lajer-espaco-5: 1.5rem;
+  --lajer-espaco-6: 2rem;
+  --lajer-espaco-7: 3rem;
+  --lajer-espaco-8: 4rem;
+  --lajer-espaco-9: 6rem;
+  --lajer-raio-p: 6px;
+  --lajer-raio-m: 10px;
+  --lajer-raio-g: 16px;
+  --lajer-raio-pilula: 999px;
+  --lajer-sombra-1: 0 1px 2px rgba(14, 42, 59, .08), 0 1px 3px rgba(14, 42, 59, .06);
+  --lajer-sombra-2: 0 6px 16px rgba(14, 42, 59, .10), 0 2px 4px rgba(14, 42, 59, .06);
+  --lajer-largura-texto: 68ch;
+  --lajer-largura-pagina: 1120px;
+}
+
+/* ---------- Base ---------- */
+.lajer, .lajer * { box-sizing: border-box; }
+.lajer { font-family: var(--lajer-fonte-sans); font-size: var(--lajer-texto-corpo); line-height: 1.6; color: var(--lajer-texto);
+  background: var(--lajer-fundo); -webkit-font-smoothing: antialiased; }
+.lajer h1, .lajer h2, .lajer h3 { font-family: var(--lajer-fonte-serif); font-weight: 700; margin: 0 0 var(--lajer-espaco-3); text-wrap: balance; }
+.lajer h1 { font-size: clamp(1.75rem, 1.2rem + 2.4vw, var(--lajer-texto-h1)); line-height: 1.15; }
+.lajer h2 { font-size: clamp(1.45rem, 1.2rem + 1.2vw, var(--lajer-texto-h2)); line-height: 1.2; }
+.lajer h3 { font-size: var(--lajer-texto-h3); line-height: 1.3; }
+.lajer h4 { font-size: var(--lajer-texto-h4); line-height: 1.35; margin: 0 0 var(--lajer-espaco-2); }
+.lajer p { margin: 0 0 var(--lajer-espaco-4); }
+.lajer a { color: var(--lajer-acao); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.lajer a:hover { color: var(--lajer-acao-hover); }
+.lajer :focus-visible { outline: 3px solid var(--lajer-foco); outline-offset: 2px; border-radius: 4px; }
+.lajer img { max-width: 100%; height: auto; }
+
+/* ---------- Componentes ---------- */
+.lj-display { font-family: var(--lajer-fonte-serif); font-weight: 700; font-size: clamp(2rem, 1.2rem + 4vw, var(--lajer-texto-display)); line-height: 1.1; }
+.lj-leitura { font-family: var(--lajer-fonte-serif); font-size: var(--lajer-texto-leitura); line-height: 1.65; max-width: var(--lajer-largura-texto); }
+.lj-apoio { color: var(--lajer-texto-apoio); font-size: var(--lajer-texto-pequeno); }
+.lj-rotulo { font-size: var(--lajer-texto-rotulo); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--lajer-texto-apoio); }
+
+.lj-botao { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 44px; padding: 0 1.25em;
+  border: 2px solid var(--lajer-acao); border-radius: var(--lajer-raio-m); background: var(--lajer-acao); color: #fff;
+  font: 700 1rem/1 var(--lajer-fonte-sans); text-decoration: none; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.lajer a.lj-botao { color: #fff; }
+.lj-botao:hover { background: var(--lajer-acao-hover); border-color: var(--lajer-acao-hover); }
+.lj-botao--contorno, .lajer a.lj-botao--contorno { background: transparent; color: var(--lajer-acao); }
+.lj-botao--contorno:hover, .lajer a.lj-botao--contorno:hover { background: var(--lajer-verde-50); color: var(--lajer-acao-hover); }
+.lj-botao--texto, .lajer a.lj-botao--texto { background: transparent; border-color: transparent; color: var(--lajer-acao); padding: 0 .5em; }
+.lj-botao--texto:hover, .lajer a.lj-botao--texto:hover { background: var(--lajer-verde-50); border-color: transparent; color: var(--lajer-acao-hover); }
+.lj-botao--claro, .lajer a.lj-botao--claro { background: var(--lajer-sol); border-color: var(--lajer-sol); color: var(--lajer-azul-marinho); }
+.lj-botao--claro:hover, .lajer a.lj-botao--claro:hover { background: #FFD766; border-color: #FFD766; color: var(--lajer-azul-marinho); }
+.lj-botao[disabled] { opacity: .45; cursor: not-allowed; }
+
+.lj-etiqueta { display: inline-block; padding: .2em .75em; border-radius: var(--lajer-raio-pilula); font-size: var(--lajer-texto-pequeno);
+  font-weight: 700; line-height: 1.5; background: var(--lajer-fundo-suave); color: var(--lajer-texto); }
+.lj-etiqueta--renovaveis { background: #E8F6EF; color: #096240; }
+.lj-etiqueta--solar { background: #FEF4D4; color: #6B4E00; }
+.lj-etiqueta--gas { background: #FDEBD6; color: #7A4005; }
+.lj-etiqueta--oleo { background: #F4E6DC; color: #8C4A1C; }
+.lj-etiqueta--agua { background: #E3F1F9; color: #1B5F85; }
+
+.lj-cartao { display: block; padding: var(--lajer-espaco-5); border: 1px solid var(--lajer-borda); border-radius: var(--lajer-raio-g);
+  background: var(--lajer-fundo); box-shadow: var(--lajer-sombra-1); }
+a.lj-cartao { text-decoration: none; color: inherit; transition: box-shadow .15s, transform .15s; }
+a.lj-cartao:hover { box-shadow: var(--lajer-sombra-2); transform: translateY(-2px); color: inherit; }
+.lj-cartao h3 { margin-top: var(--lajer-espaco-2); }
+
+.lj-aviso { padding: var(--lajer-espaco-3) var(--lajer-espaco-4); border-left: 4px solid var(--lajer-info); border-radius: var(--lajer-raio-p);
+  background: #E3F1F9; color: var(--lajer-texto); }
+.lj-aviso--sucesso { border-color: var(--lajer-sucesso); background: var(--lajer-verde-50); }
+.lj-aviso--atencao { border-color: var(--lajer-sol); background: #FEF4D4; }
+.lj-aviso--erro { border-color: var(--lajer-erro); background: #FBE9E7; }
+
+.lj-campo { display: grid; gap: var(--lajer-espaco-1); font-size: var(--lajer-texto-pequeno); font-weight: 700; }
+.lj-campo input { min-height: 44px; padding: 0 var(--lajer-espaco-3); border: 1px solid var(--lajer-neutro-300); border-radius: var(--lajer-raio-p);
+  font: 400 1rem var(--lajer-fonte-sans); color: var(--lajer-texto); background: #fff; width: 100%; }
+.lj-campo input:focus { outline: 3px solid var(--lajer-foco); outline-offset: 1px; border-color: var(--lajer-foco); }
+
+.lj-faixa { height: 6px; border: 0; margin: 0; background: var(--lajer-degrade); border-radius: var(--lajer-raio-pilula); }
+.lj-escuro { background: var(--lajer-fundo-escuro); color: var(--lajer-texto-invertido); }
+.lajer .lj-escuro a:not(.lj-botao) { color: var(--lajer-verde-200); }
+.lj-topo { display: flex; align-items: center; justify-content: space-between; gap: var(--lajer-espaco-4); flex-wrap: wrap;
+  padding: var(--lajer-espaco-3) var(--lajer-espaco-5); border-bottom: 1px solid var(--lajer-borda); background: var(--lajer-fundo); }
+.lj-topo img { height: 44px; width: auto; display: block; }
+.lj-topo nav { display: flex; gap: var(--lajer-espaco-5); flex-wrap: wrap; font-weight: 700; font-size: var(--lajer-texto-pequeno); }
+.lajer .lj-topo nav a { color: var(--lajer-texto); text-decoration: none; }
+.lajer .lj-topo nav a:hover { color: var(--lajer-acao); }
