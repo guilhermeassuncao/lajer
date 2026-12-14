@@ -1,7 +1,141 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
-<title>Lajer — Latin American Journal of Energy Research</title>
-<meta http-equiv="refresh" content="0; url=https://periodicos.ufes.br/lajer">
-<link rel="canonical" href="https://periodicos.ufes.br/lajer">
-<script>location.replace("https://periodicos.ufes.br/lajer")</script>
-</head><body><p>Redirecionando para <a href="https://periodicos.ufes.br/lajer">periodicos.ufes.br/lajer</a>…</p></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAJER — Latin American Journal of Energy Research</title>
+<meta name="description" content="Revista científica da Ufes de acesso aberto. Conheça as áreas de pesquisa em energia e as orientações para autores da Lajer.">
+<link rel="canonical" href="https://lajer.com.br/">
+<link rel="icon" type="image/svg+xml" href="design-system/marca/favicon/favicon.svg">
+<link rel="stylesheet" href="design-system/lajer.css">
+<style>
+body{margin:0;display:grid;grid-template-columns:50% 50%;min-height:100svh}
+header{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6vh 5.33vw min(26vw,46vh)}
+header img{width:100%;max-width:544px!important;z-index:1}
+header svg{position:absolute;bottom:0;width:100%;height:auto;max-height:none}
+header div{position:relative;margin-top:24px;color:#c5d9de;font-size:15px;text-align:center}
+main{align-self:center;width:min(85%,570px);margin:auto;padding:36px 0}
+.lj-rotulo{color:var(--lajer-verde-folha);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+
+.lajer h1{font-size:clamp(37px,3.35vw,52px);line-height:1.09;margin-bottom:20px}
+.lajer p{font-size:18px;color:var(--lajer-texto-apoio);margin-bottom:26px}
+.autores{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;background:var(--lajer-verde-50);border:1px solid var(--lajer-verde-100);border-radius:var(--lajer-raio-m);padding:18px 20px;margin-bottom:24px}
+.autores svg{color:var(--lajer-verde-700);width:20px;height:20px}
+.lajer .autores h2{font:700 13px/1.3 var(--lajer-fonte-sans);letter-spacing:.09em;text-transform:uppercase;color:var(--lajer-verde-700);margin:0}
+.lajer .autores p{grid-column:1/-1;color:var(--lajer-azul-marinho);line-height:1.4;text-wrap:pretty;margin:0}
+.lj-botao{min-height:52px;gap:20px}
+@media(max-width:800px){
+body{grid-template-columns:100%;grid-template-rows:auto 1fr}
+header{padding:22px 0 0;justify-content:start}
+header img{width:min(70%,310px)}
+header svg{position:relative;width:100%;height:auto;max-height:calc(100svh - 610px)}
+
+header div{display:none}
+main{width:min(88%,540px);padding:24px 0}
+.lajer h1{font-size:clamp(29px,7.9vw,40px);margin-bottom:12px}
+.lj-rotulo{margin-bottom:12px;font-size:12px}
+.lajer p{font-size:16px;line-height:1.45;margin-bottom:18px}
+.autores{padding:14px;margin-bottom:16px}
+.lajer .autores h2{font-size:12px;margin:0}
+.lajer .autores p{width:100%}
+.lj-botao{width:100%;min-height:48px}
+}
+@media(max-width:800px) and (max-height:799px){
+header{padding:12px 0 0}header img{width:min(59%,220px)}
+.autores{padding:10px;margin-bottom:10px;row-gap:3px}main{padding:14px 0}.lajer p{font-size:15px;margin-bottom:12px}.lj-rotulo{margin-bottom:8px}
+}
+@media(max-width:800px) and (min-height:715px) and (max-height:799px){
+header svg{max-height:calc(100svh - 510px)}
+}
+@media(max-width:800px) and (max-height:714px){
+header{padding-bottom:12px}header svg{display:none}
+}
+@media(max-width:360px) and (max-height:610px){
+main{padding:8px 0}.lajer p{margin-bottom:8px;font-size:14px}.lj-rotulo{margin-bottom:4px}
+}
+@media(max-width:800px) and (min-height:715px) and (max-height:834px){header{padding:12px 0 0}header img{width:min(62%,230px)}main{padding:12px 0}.lajer p{margin-bottom:12px}.lajer h1{font-size:30px}.lj-rotulo{margin-bottom:6px}}
+@media(max-width:800px) and (max-height:799px){.lajer p{margin-bottom:8px}}
+@media(max-width:370px) and (min-height:715px) and (max-height:799px){
+header svg{max-height:calc(100svh - 553px)}
+}
+@media(max-width:800px) and (min-height:800px) and (max-height:834px){
+header svg{max-height:calc(100svh - 550px)}
+}
+@media(min-width:400px) and (max-width:800px) and (min-height:835px) and (max-height:890px){
+main{padding:12px 0}
+}
+@media(min-width:801px) and (max-aspect-ratio: 2/1){header svg{max-height:53vh}}
+@media(min-width:801px) and (min-aspect-ratio: 2/1){header svg{max-height:55vh}header{padding:3vh 5.33vw 54vh}}
+@media(min-width:801px) and (max-height:690px), (min-width:650px) and (max-width:800px) and (min-height:501px) and (max-height:952px){
+body{grid-template-columns:50% 50%;grid-template-rows:auto}
+main{width:min(85%,570px);padding:12px 0}
+header{padding:4vh 4vw min(26vw,50vh);justify-content:center}
+header img{width:100%}
+header div{display:block}
+header svg{position:absolute;display:block;max-height:53vh}
+.lajer h1{font-size:clamp(27px,3.45vw,44px);margin-bottom:14px}
+.lj-rotulo,.lajer p{margin-bottom:14px}
+.lajer p{font-size:16px;line-height:1.4}
+.autores{padding:12px;margin-bottom:14px}
+}
+/* O cabeçalho recorta as ondas que continuam abaixo do viewBox. */
+@media(min-width:801px) and (min-height:501px){
+header svg{transform:translateY(-10%);overflow:visible}
+}
+@media(min-width:801px) and (min-height:501px) and (max-height:900px) and (min-aspect-ratio:8/5){
+header{padding:3vh 5.33vw min(30vw,54vh)}
+header img{max-width:min(66vh,544px)!important}
+header div{margin-top:12px}
+}
+@media(min-width:600px) and (max-height:500px){
+body{grid-template-columns:35% 65%;grid-template-rows:auto}
+header div{display:none}header{padding:0 3vw 17vw;justify-content:center}header img{width:100%}header svg{display:block;position:absolute;height:auto;max-height:none}
+main{width:92%;padding:8px 0}.lj-rotulo{display:none}.lajer h1{font-size:23px;margin-bottom:6px}
+.lajer p{font-size:14px;line-height:1.3;margin-bottom:8px}.autores{padding:7px 10px;margin-bottom:8px}.lajer .autores h2{font-size:12px;margin-bottom:0}.lj-botao{min-height:44px;width:100%}
+}
+</style>
+</head>
+<body class="lajer">
+<header class="lj-escuro"><img src="design-system/marca/logo-com-nome-completo/lajer-logo-com-nome-completo-fundo-escuro.svg" alt="Lajer — Latin American Journal of Energy Research"><div>Universidade Federal do Espírito Santo</div><svg preserveAspectRatio="xMidYMin slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380" aria-hidden="true">
+<defs>
+  <linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="488" y1="118" x2="488" y2="193">
+    <stop stop-color="#F7C948"/><stop offset=".28" stop-color="#F7C948"/><stop offset="1" stop-color="#F28A1E"/>
+  </linearGradient>
+  <linearGradient id="azul" x2="0" y2="1">
+    <stop stop-color="#2F8FC4"/><stop offset=".61" stop-color="#0E2A3B"/>
+  </linearGradient>
+  <linearGradient id="terra" gradientUnits="userSpaceOnUse" x1="620" y1="242" x2="612" y2="145">
+    <stop stop-color="#0E2A3B"/><stop offset=".77" stop-color="#8C4A1C"/><stop offset=".88" stop-color="#8C4A1C"/><stop offset="1" stop-color="#F28A1E"/>
+  </linearGradient>
+  <linearGradient id="agua" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="380">
+    <stop stop-color="#2F8FC4" stop-opacity=".34"/><stop offset="1" stop-color="#2F8FC4" stop-opacity="0"/>
+  </linearGradient>
+  <path id="blade" d="M-1.6 0Q-6 -18 -4 -34L1 -98Q3 -101 3.2 -92L4 -21L1.6 0Z"/>
+  <g id="rotor"><use href="#blade"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/><circle r="5"/></g>
+  <path id="mast" d="M-2 0h4l3 168h-10Z"/>
+</defs>
+<rect width="700" height="380" fill="#0E2A3B"/>
+<circle cx="488" cy="210" r="92" fill="url(#sun)"/>
+<path d="M0 154 Q130 154 310 223 T700 162V380H0" fill="url(#azul)" fill-opacity=".87"/>
+<path d="M265 260C425 227 562 132 700 150V380H265Z" fill="url(#terra)"/>
+<path d="M265 260C425 227 562 132 700 150" fill="none" stroke="#F28A1E" stroke-width="1.7" stroke-opacity=".95"/>
+<path d="M0 242Q140 282 364 212T700 240V380H0" fill="#17605E"/>
+<g fill="#D4E7DB">
+  <g transform="translate(184 115) scale(.96)"><use href="#mast"/><use href="#rotor" transform="rotate(-17)"/></g>
+  <g transform="translate(324 162) scale(.64)"><use href="#mast"/><use href="#rotor" transform="rotate(-1)"/></g>
+  <g transform="translate(67 171) scale(.40)"><use href="#mast"/><use href="#rotor" transform="rotate(-29)"/></g>
+</g><path d="M-10 218 C260 176 370 392 710 225V440H-10Z" fill="#0B735B"/><g fill="none" stroke="#57C794" stroke-opacity="0.46"><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 0.00)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 5.14)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 10.56)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 16.26)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 22.24)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 28.50)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 35.04)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 41.86)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 48.96)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 56.34)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 64.00)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 71.94)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 80.16)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 88.66)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 97.44)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 106.50)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 115.84)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 125.46)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 135.36)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 145.54)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 156.00)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 166.74)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 177.76)"/><path d="M-10 218 C260 176 370 392 710 225" transform="translate(0 189.06)"/></g><path d="M-10 342 C235 380 450 138 710 215V440H-10Z" fill="#0A483F"/><g fill="none" stroke="#A3CC3A" stroke-opacity="0.46"><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 0.00)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 5.14)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 10.56)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 16.26)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 22.24)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 28.50)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 35.04)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 41.86)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 48.96)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 56.34)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 64.00)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 71.94)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 80.16)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 88.66)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 97.44)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 106.50)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 115.84)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 125.46)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 135.36)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 145.54)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 156.00)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 166.74)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 177.76)"/><path d="M-10 342 C235 380 450 138 710 215" transform="translate(0 189.06)"/></g><path d="M-10 270 C235 202 500 439 710 313V440H-10Z" fill="#0E2A3B"/><path d="M-10 270 C235 202 500 439 710 313V440H-10Z" fill="url(#agua)"/><g fill="none" stroke="#2F8FC4" stroke-opacity="0.78"><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 0.00)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 5.14)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 10.56)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 16.26)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 22.24)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 28.50)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 35.04)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 41.86)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 48.96)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 56.34)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 64.00)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 71.94)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 80.16)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 88.66)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 97.44)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 106.50)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 115.84)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 125.46)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 135.36)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 145.54)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 156.00)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 166.74)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 177.76)"/><path d="M-10 270 C235 202 500 439 710 313" transform="translate(0 189.06)"/></g></svg></header>
+<main>
+<div class="lj-rotulo">Revista científica da Ufes</div>
+<h1>Pesquisa em energia com acesso aberto</h1>
+<p>A Lajer publica artigos científicos originais sobre petróleo e gás, geologia, geofísica, engenharias, eficiência energética, energias renováveis e transição energética.</p>
+<p>São publicadas três edições por ano. A leitura, a submissão e a publicação são gratuitas.</p>
+<section class="autores">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM13 2v7h7M8 13h8M8 17h5"/>
+</svg>
+<h2>Antes de submeter</h2>
+<p>A Lajer <strong>não aceita</strong> artigos que se limitem à <strong>revisão bibliográfica</strong>.</p>
+</section>
+<a class="lj-botao" href="https://periodicos.ufes.br/lajer/pt_BR">Acessar o periódico na Ufes <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4L17 10L11 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</main></body></html>
